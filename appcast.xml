@@ -3,6 +3,15 @@
     <channel>
         <title>ChromaLens</title>
         <item>
+            <title>1.0.2</title>
+            <pubDate>Sat, 12 Dec 2026 23:01:18 +0100</pubDate>
+            <sparkle:version>1.0.2</sparkle:version>
+            <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/memfrag/ChromaLens/releases/download/1.0.2/ChromaLens-1.0.2.dmg" length="5838465" type="application/octet-stream" sparkle:edSignature="TUP8ZBPJVC2z75Ya6KbovtkN3nB+AU5Hg1Sw3yub5IXe5HWhcrr1NZ3ZKjW9WxPRFh+sB/1PLea06mxH2DVjBQ=="/>
+        </item>
+        <item>
             <title>1.0.1</title>
             <pubDate>Thu, 22 Oct 2026 20:28:27 +0200</pubDate>
             <sparkle:version>1.0.1</sparkle:version>
